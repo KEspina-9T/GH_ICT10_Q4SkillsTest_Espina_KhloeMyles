@@ -1,0 +1,41 @@
+body {
+    background-color: #F2EEEC;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: Crimson Text;
+    color: #A38F85;
+    text-align: center;
+
+}
+
+form {
+    background-color: #A38F85;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.btn {
+    background-color: #D5B2A7;
+    color: white;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #E6D7CB;
+}
